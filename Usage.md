@@ -1,3 +1,3 @@
 Here is a quick introductory video that illustrates how it can be used.
 
-https://github.com/user-attachments/assets/d6554d0e-0c07-4a76-aa2b-9228489f90a6
+https://github.com/user-attachments/assets/1fdb4bb0-3f71-4ede-a927-576df76c6ce4
